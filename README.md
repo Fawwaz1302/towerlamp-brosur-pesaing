@@ -20,3 +20,4 @@ Kumpulan brosur dan datasheet towerlamp dari produsen/distributor, disimpan supa
 | lighting-tower-data-sheet-as4006-m5-english.pdf | Himoinsa AS4006 M5 | 2 | https://himoinsa.com/lighting-tower/as4006-m5/2-19-190/eng.html |
 | lighting-tower-data-sheet-as4006-m6-english (1).pdf | Himoinsa AS4006 M6 | 2 | Data sheet Himoinsa |
 | Sembrani 4LT1400M7 LED.jpg, Sembrani 4LT1400M7 LED (2).jpg | Sembrani 4LT1400M7 LED | - | Foto brosur |
+| HiLight_Light_Tower_Range_Brochure_US.pdf | Atlas Copco HiLight range US (E4+, V7+, MS3, MI 6) | 8-10 (MI 6 spek di hal. 10) | Brosur Atlas Copco USA (Jun 2026), dari situs atlascopco.com/en-us |
